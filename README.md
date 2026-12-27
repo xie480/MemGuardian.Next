@@ -37,6 +37,16 @@ MemGuardian.Next 关注可用物理内存、系统 Commit、分页活动和内�
 
 进程保护包括前台程序、最近 120 秒使用过的程序、Windows 关键进程、工具自身、denylist，以及身份或使用历史未知的进程。进程退出、Access Denied 和 PDH 计数器不可用都会按容错路径处理。
 
+## 发行版
+
+在 [GitHub Releases](https://github.com/xie480/MemGuardian.Next/releases) 下载 Windows x64 自包含压缩包，不需要额外安装 .NET SDK 或 Runtime：
+
+- `MemGuardian.Next-v0.1.0-win-x64-desktop.zip`：完整解压后启动 `MemGuardian.Next.Desktop.exe`。首次使用建议保持自动回收关闭。
+- `MemGuardian.Next-v0.1.0-win-x64-cli.zip`：完整解压后，在终端执行 `memguardian.exe --help`。先使用只读诊断或 `run --dry-run`，再自行决定是否启用回收。
+- `SHA256SUMS.txt`：压缩包 SHA-256 校验值。
+
+这两个发行包无需安装器；保留全部同目录运行时文件。源代码采用 [MIT License](LICENSE)，随包分发的第三方运行时保留各自许可，参见 [Third-party notices](THIRD_PARTY_NOTICES.md)。
+
 ## 快速开始
 
 ### 1. 准备环境
