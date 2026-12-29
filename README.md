@@ -1,5 +1,7 @@
 # MemGuardian.Next
 
+简体中文 | [English](README.en.md)
+
 <p align="center">
   <strong>看清内存压力来源，再决定是否回收。</strong><br />
   面向 Windows 10/11 x64 的本地内存诊断与自适应 Working Set 回收工具
