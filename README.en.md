@@ -1,6 +1,6 @@
-# MemGuardian.Next
+<h1 align="center">MemGuardian.Next</h1>
 
-[Simplified Chinese](README.md) | English
+<p align="center"><a href="README.md">简体中文</a> · <strong>English</strong></p>
 
 <p align="center">
   <strong>Understand the source of memory pressure before deciding whether to reclaim memory.</strong><br />
